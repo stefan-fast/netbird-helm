@@ -731,7 +731,7 @@ dashboard:
     pullPolicy: IfNotPresent
 
     ## @param image.tag image tag (immutable tags are recommended)
-    tag: "v2.103.1"
+    tag: "v2.104.0"
 
   ## @param imagePullSecrets image pull secrets
   imagePullSecrets: []
